@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Figures"
+  short_description: "Draw editable teasers and method figures for research papers"
+  default_prompt: "Use $paper-figure-design to draw an introduction figure or method diagram from my manuscript."
